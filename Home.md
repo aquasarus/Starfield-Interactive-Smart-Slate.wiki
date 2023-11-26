@@ -1,0 +1,9 @@
+# Starfield ISS Wiki
+
+While 90% of this app should be self-explanatory and intuitive to use, here are some tips and instructions on some more advanced usages!
+
+### 🛈 In-App Tooltips
+When in doubt, first see if there is a 🛈 icon nearby. Hover over it to see some tips!
+
+### Questions?
+If anything appears wrong or unclear, feel free to [report an issue](https://github.com/aquasarus/Starfield-Interactive-Smart-Slate/issues) describing the problem.
