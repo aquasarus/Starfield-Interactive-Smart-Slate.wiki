@@ -1,5 +1,3 @@
-# Starfield ISS Wiki
-
 While 90% of this app should be self-explanatory and intuitive to use, here are some tips and instructions on some more advanced usages!
 
 ### 🛈 In-App Tooltips
