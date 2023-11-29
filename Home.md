@@ -6,6 +6,7 @@ When in doubt, first see if there is a 🛈 icon nearby. Hover over it to see so
 
 ### Pages
 - [Outposts](https://github.com/aquasarus/Starfield-Interactive-Smart-Slate/wiki/Outposts)
+- [Planetary Data](https://github.com/aquasarus/Starfield-Interactive-Smart-Slate/wiki/Planetary-Data)
 
 ### Questions?
 If anything appears wrong or unclear, feel free to [report an issue](https://github.com/aquasarus/Starfield-Interactive-Smart-Slate/issues) describing the problem.
