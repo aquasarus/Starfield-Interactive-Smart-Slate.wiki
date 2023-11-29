@@ -5,8 +5,8 @@ While 90% of this app should be self-explanatory and intuitive to use, here are 
 When in doubt, first see if there is a 🛈 icon nearby. Hover over it to see some tips!
 
 ### Pages
-- [Outposts](https://github.com/aquasarus/Starfield-Interactive-Smart-Slate/wiki/Outposts)
 - [Planetary Data](https://github.com/aquasarus/Starfield-Interactive-Smart-Slate/wiki/Planetary-Data)
+- [Outposts](https://github.com/aquasarus/Starfield-Interactive-Smart-Slate/wiki/Outposts)
 
 ### Questions?
 If anything appears wrong or unclear, feel free to [report an issue](https://github.com/aquasarus/Starfield-Interactive-Smart-Slate/issues) describing the problem.
