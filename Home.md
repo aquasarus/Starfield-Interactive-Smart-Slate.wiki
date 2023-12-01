@@ -4,7 +4,7 @@ While 90% of this app should be self-explanatory and intuitive to use, here are 
 ### 🛈 In-App Tooltips
 When in doubt, first see if there is a 🛈 icon nearby. Hover over it to see some tips!
 
-### Pages
+### Topics
 - [Planets and Moons](https://github.com/aquasarus/Starfield-Interactive-Smart-Slate/wiki/Planets-and-Moons)
 - [Outposts](https://github.com/aquasarus/Starfield-Interactive-Smart-Slate/wiki/Outposts)
 - [User Data](https://github.com/aquasarus/Starfield-Interactive-Smart-Slate/wiki/User-Data)
